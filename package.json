@@ -1,0 +1,27 @@
+{
+  "name": "ai-chatbot-airline-assistant",
+  "version": "1.0.0",
+  "description": "An AI chatbot that assists airline passengers by summarizing boarding rules, generating travel plans, and recommending nearby services.",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "live-server src",
+    "build": "webpack --mode production"
+  },
+  "dependencies": {
+    "axios": "^0.21.1",
+    "express": "^4.17.1"
+  },
+  "devDependencies": {
+    "webpack": "^5.24.2",
+    "webpack-cli": "^4.5.0",
+    "live-server": "^1.2.1"
+  },
+  "keywords": [
+    "chatbot",
+    "airline",
+    "travel",
+    "AI"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
