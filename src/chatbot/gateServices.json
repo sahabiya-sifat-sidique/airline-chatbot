@@ -1,0 +1,223 @@
+{
+  "DEL": {
+    "Gate 14B": {
+      "airportCode": "DEL",
+      "food": [
+        { "name": "Café Coffee Day", "distance": "3 mins" },
+        { "name": "Subway", "distance": "5 mins" }
+      ],
+      "shops": [
+        { "name": "Miniso", "distance": "4 mins" },
+        { "name": "Duty Free", "distance": "6 mins" }
+      ],
+      "prayerRooms": [
+        { "name": "Prayer Room A", "distance": "2 mins" }
+      ],
+      "lounges": [
+        { "name": "Lounge A", "distance": "5 mins" }
+      ],
+      "toyShops": [
+        { "name": "Hamleys", "distance": "3 mins" }
+      ],
+      "bookStores": [
+        { "name": "WH Smith", "distance": "4 mins" }
+      ],
+      "jewelleryShops": [
+        { "name": "Tanishq", "distance": "3 mins" }
+      ],
+      "pharmacies": [
+        { "name": "Apollo Pharmacy", "distance": "2 mins" }
+      ]
+    },
+    "Gate 7A": {
+      "airportCode": "DEL",
+      "food": [
+        { "name": "Burger King", "distance": "2 mins" }
+      ],
+      "shops": [
+        { "name": "Fashion Zone", "distance": "3 mins" }
+      ],
+      "prayerRooms": [
+        { "name": "Prayer Room B", "distance": "4 mins" }
+      ],
+      "lounges": [
+        { "name": "Lounge B", "distance": "6 mins" }
+      ]
+    }
+  },
+  "JFK": {
+    "Gate 22": {
+      "airportCode": "JFK",
+      "food": [
+        { "name": "Starbucks", "distance": "2 mins" },
+        { "name": "Shake Shack", "distance": "5 mins" }
+      ],
+      "shops": [
+        { "name": "JFK Souvenirs", "distance": "3 mins" }
+      ],
+      "prayerRooms": [
+        { "name": "JFK Prayer Room", "distance": "6 mins" }
+      ],
+      "lounges": [
+        { "name": "Delta Sky Club", "distance": "4 mins" }
+      ]
+    },
+    "Gate 4": {
+      "airportCode": "JFK",
+      "food": [
+        { "name": "LaGuardia Deli", "distance": "3 mins" }
+      ],
+      "shops": [
+        { "name": "Book & Gift", "distance": "2 mins" }
+      ],
+      "prayerRooms": [],
+      "lounges": [
+        { "name": "Club Lounge", "distance": "7 mins" }
+      ]
+    }
+  },
+  "LAX": {
+    "Gate 12": {
+      "airportCode": "LAX",
+      "food": [
+        { "name": "In-N-Out", "distance": "3 mins" }
+      ],
+      "shops": [
+        { "name": "LAX Duty Free", "distance": "6 mins" }
+      ],
+      "prayerRooms": [],
+      "lounges": [
+        { "name": "United Club", "distance": "5 mins" }
+      ]
+    }
+  },
+  "LHR": {
+    "Gate 5": {
+      "airportCode": "LHR",
+      "food": [
+        { "name": "Pret A Manger", "distance": "4 mins" }
+      ],
+      "shops": [
+        { "name": "Harrods Travel", "distance": "3 mins" }
+      ],
+      "prayerRooms": [
+        { "name": "LHR Prayer Room", "distance": "5 mins" }
+      ],
+      "lounges": [
+        { "name": "BA Lounge", "distance": "6 mins" }
+      ]
+    }
+  },
+  "CDG": {
+    "Gate 18": {
+      "airportCode": "CDG",
+      "food": [
+        { "name": "Paul Bakery", "distance": "2 mins" }
+      ],
+      "shops": [
+        { "name": "Paris Duty Free", "distance": "5 mins" }
+      ],
+      "prayerRooms": [],
+      "lounges": [
+        { "name": "Air France Lounge", "distance": "3 mins" }
+      ]
+    }
+  },
+  "DXB": {
+    "Gate A10": {
+      "airportCode": "DXB",
+      "food": [
+        { "name": "Al Baik", "distance": "3 mins" }
+      ],
+      "shops": [
+        { "name": "Dubai Duty Free", "distance": "2 mins" }
+      ],
+      "prayerRooms": [
+        { "name": "DXB Prayer Room", "distance": "1 min" }
+      ],
+      "lounges": [
+        { "name": "Emirates Lounge", "distance": "4 mins" }
+      ]
+    }
+  },
+  "SIN": {
+    "Gate C3": {
+      "airportCode": "SIN",
+      "food": [
+        { "name": "Toast Box", "distance": "3 mins" }
+      ],
+      "shops": [
+        { "name": "Kopitiam Souvenirs", "distance": "4 mins" }
+      ],
+      "prayerRooms": [
+        { "name": "SIN Prayer Room", "distance": "6 mins" }
+      ],
+      "lounges": [
+        { "name": "SilverKris Lounge", "distance": "5 mins" }
+      ]
+    }
+  },
+  "HND": {
+    "Gate 21": {
+      "airportCode": "HND",
+      "food": [
+        { "name": "Sushi Express", "distance": "2 mins" }
+      ],
+      "shops": [
+        { "name": "Tokyo Gifts", "distance": "3 mins" }
+      ],
+      "prayerRooms": [],
+      "lounges": [
+        { "name": "ANA Lounge", "distance": "4 mins" }
+      ]
+    }
+  },
+  "SYD": {
+    "Gate 8": {
+      "airportCode": "SYD",
+      "food": [
+        { "name": "Aussie Grill", "distance": "5 mins" }
+      ],
+      "shops": [
+        { "name": "Sydney Souvenirs", "distance": "4 mins" }
+      ],
+      "prayerRooms": [],
+      "lounges": [
+        { "name": "Qantas Lounge", "distance": "6 mins" }
+      ]
+    }
+  }
+  ,
+  "IDR": {
+    "Gate 1": {
+      "airportCode": "IDR",
+      "food": [
+        { "name": "Local Sweets", "distance": "2 mins" }
+      ],
+      "shops": [
+        { "name": "Indore Duty Free", "distance": "3 mins" }
+      ],
+      "prayerRooms": [
+        { "name": "IDR Prayer Room", "distance": "1 min" }
+      ],
+      "lounges": [
+        { "name": "Regional Lounge", "distance": "4 mins" }
+      ]
+    }
+  },
+  "BHO": {
+    "Gate A": {
+      "airportCode": "BHO",
+      "food": [
+        { "name": "Bhopal Bites", "distance": "3 mins" }
+      ],
+      "shops": [
+        { "name": "Bhopal Crafts", "distance": "4 mins" }
+      ],
+      "prayerRooms": [],
+      "lounges": [
+        { "name": "BHO Lounge", "distance": "5 mins" }
+      ]
+    }
+  }
+}
